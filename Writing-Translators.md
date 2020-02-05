@@ -69,6 +69,9 @@ Finally, one can post questions in the [Zotero development forum](https://groups
 // If the page has links to other pages with metadata, the function must return "multiple".
 // Returns nothing in case the page cannot be translated for some reason. Useful when
 // the target RegEx alone cannot filter potential target pages.
+
+// Different item types have different fields/representations of the underlying metadata item.
+// The underlying JSON schemas can be view in the Scaffold tool (accessible through its "Help" menu ).
 function detectWeb(doc, url) {
 	if (url.match(/article-.+\.xml$/)) {
 		return "journalArticle";
