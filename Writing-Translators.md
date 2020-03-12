@@ -8,7 +8,7 @@ We almost exclusively write web translators for our purposes. They end being use
 ## Development Environment
 Ideally, one would want to replace the default translators that are bundled with the Zotero client with those from this [repo](https://github.com/ubtue/zotero-translators). This can be done by replacing the `translators` folder in the local Zotero installation with a local Git repository that points to this one. Also, one must turn off the automatic updating of translators in the Zotero client's preferences.
 
-Translators can be written using the [Zotero Scaffold](https://www.zotero.org/support/dev/translators/scaffold) tool (recommended) built into the Zotero client or manually using any text editor. Filenames of newly-written translators are prefixed with "ubtue_".
+Translators can be written using the [Translator Editor](https://www.zotero.org/support/dev/translators/scaffold) tool (recommended) built into the Zotero client (Tools > Developer > Translator Editor) or manually using any text editor. Filenames of newly-written translators are prefixed with "ubtue_".
 
 ### Debugging Translators
 Debugging can be tricky for multiple reasons. First and foremost, the Zotero client and the web browser extension can be finicky and refuse to update any locally/recently made changes to translators. This can be frustrating as the issue crops up constantly and yet is inconsistent enough to prevent one from fixing it. The workflow that seems to work most consistently involves the following steps:
