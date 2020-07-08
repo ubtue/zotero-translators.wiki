@@ -20,7 +20,7 @@ Debugging can be tricky for multiple reasons. First and foremost, the Zotero cli
 * Use the Zotero browser plugin to harvest the web page's metadata.
 Alternatively, one could use the "Reset Translators" button in the browser plugin's setting page. Theoretically, it should have the same effect as the above steps, but empirical results have shown that this method is rather hit-or-miss.
 
-Sometimes when using the Translation Editor and executing doWeb, you might only see the message "Translation successful" without any item being generated. If this occurs, try restarting Zotero and executing doWeb again. If the error still occurs, there might be some kind of Cookie mechanics that you should accept or any other kind of popup which you need to close, before you can use the translator.
+Sometimes when using the Translator Editor and executing doWeb, you might only see the message "Translation successful" without any item being generated. If this occurs, try restarting Zotero and executing doWeb again. If the error still occurs, there might be some kind of Cookie mechanics that you should accept or any other kind of popup which you need to close, before you can use the translator.
 
 Finally, one can post questions in the [Zotero development forum](https://groups.google.com/forum/#!forum/zotero-dev).
 
